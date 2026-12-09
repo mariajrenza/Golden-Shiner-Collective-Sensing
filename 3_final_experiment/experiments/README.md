@@ -1,8 +1,8 @@
 # Experiments for the report
 
 These files run the experiments and the analysis of the report. They use the model `../shiner_model.py` and the helper
-functions in `../checks/study_code/study_tools.py` without changing them. Run all commands from this folder (`experiments/`).
-You need the packages in `../requirements.txt` plus `scipy` and `statsmodels`.
+functions in `study_tools.py` (the same study code as in `../../1_school_model/checks/study_code/`) without changing them.
+Run all commands from this folder (`experiments/`). You need the packages in `../../requirements.txt`.
 
 ## Files
 
