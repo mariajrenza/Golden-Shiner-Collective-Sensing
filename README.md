@@ -343,8 +343,8 @@ All five members chose the research topic, the environment and the model togethe
 | Who | Main part |
 |---|---|
 | **María José Renza** | Theoretical framework (the literature, the zone model with its equations and parameters), the Couzin interaction logic, the validation checks and parameter studies of stage 1, the light exploration of stage 2, project organisation, and this repository |
-| **Jacopo Di Paola** | The light field and the light-dependent speed rule; also helped check the maths |
-| **Fabio Catellani** | The speed and the time-step handling |
+| **Jacopo Di Paola** | The light field and the light-dependent speed rule; the analysis of the final experiments; also helped check the maths |
+| **Fabio Catellani** | The speed and the time-step handling; the analysis of the final experiments |
 | **Doruk Çavuşoğlu** | The 3D visualization in PyVista |
 | **Maja Stief** | The report and the analysis of the final experiments |
 
