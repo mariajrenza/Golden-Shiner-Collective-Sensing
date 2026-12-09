@@ -350,7 +350,7 @@ All five members chose the research topic, the environment and the model togethe
 
 The group's own repository, with the files as they were handed in, is [JacopodiPaola/Multi-Agent-Systems-Project-2026](https://github.com/JacopodiPaola/Multi-Agent-Systems-Project-2026). This repository keeps its commit history and adds the earlier stages and the story around them.
 
-Generative AI tools were used in this project for explanations, writing support, automating checks and parts of the visualization code. Each member declared their own use in the report, and the appendix notebook repeats it next to each part of the code.
+Generative AI tools were used in this project for explanations, automating checks and parts of the visualization code. Each member declared their own use in the report, and the appendix notebook repeats it next to each part of the code.
 
 ## References
 
