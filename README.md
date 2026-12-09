@@ -22,13 +22,18 @@ Course project for *Multi-Agent Systems* (Tilburg University, 2026), Group 10. W
 ## The story in one picture
 
 ```mermaid
-flowchart LR
-    P["The papers<br/>Couzin 2002, Berdahl 2013<br/>Puckett 2018, Katz 2011<br/>Tunstrøm 2013, Hein 2015"] --> M["The model<br/>three zones, in Mesa"]
-    M --> S1["Stage 1<br/>7 checks and 8 trials<br/>when does a school work?"]
-    S1 --> S2["Stage 2<br/>light exploration<br/>2 fields, 200 runs"]
-    S1 --> S3["Stage 3<br/>final experiment<br/>14 conditions, 420 runs"]
-    S2 -. "same lesson:<br/>strong speed contrast" .-> S3
-    S3 --> S4["Stage 4<br/>report and appendix"]
+flowchart TD
+    P["<b>The papers</b><br/>Couzin 2002 · Berdahl 2013 · Puckett 2018<br/>Katz 2011 · Tunstrøm 2013 · Hein 2015"]
+    M["<b>The model</b><br/>three zones around every fish, in Mesa"]
+    S1["<b>Stage 1</b> · the school before the light<br/>7 checks and 8 trials: when does a school work?"]
+    S2["<b>Stage 2</b> · light exploration<br/>2 light fields, 200 runs"]
+    S3["<b>Stage 3</b> · the final experiment<br/>14 conditions, 420 runs"]
+    S4["<b>Stage 4</b> · report and appendix"]
+    P --> M --> S1
+    S1 --> S2
+    S1 --> S3
+    S2 -. "same lesson: a strong speed contrast" .-> S3
+    S3 --> S4
 ```
 
 | Stage | Folder | What it answers |
