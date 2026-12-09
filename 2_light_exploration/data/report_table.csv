@@ -1,0 +1,6 @@
+possible finding,verdict,numbers behind it,figure
+collective effect in WallGradient (option C),clear collective effect,"steady mean light: groups 0.122 ± 0.014, solitary 0.270 ± 0.004 (mean ± SE, 10 seeds each); difference = 10.3 SE; area average 0.500","light_over_time.png, heatmaps.png"
+collective effect in DarkSpot (option C),clear collective effect,"steady mean light: groups 0.376 ± 0.036, solitary 0.856 ± 0.002 (mean ± SE, 10 seeds each); difference = 13.3 SE; area average 0.935","light_over_time.png, heatmaps.png"
+"group size effect (DarkSpot, option C)",improves with group size,"steady mean light: 20 fish 0.376 ± 0.036, 2 fish 0.897 ± 0.016 (mean ± SE, 10 seeds each); difference = 13.3 SE",group_size.png
+"robustness across options (A, B, C, narrow)",WallGradient: holds in 2 of 3; DarkSpot: holds in 1 of 3,WallGradient: A = clear collective effect (10.3 SE); B = clear collective effect (4.3 SE); narrow = no collective effect (-0.2 SE) | DarkSpot: A = clear collective effect (8.2 SE); B = no collective effect (-3.3 SE); narrow = no collective effect (-5.7 SE) (10 seeds each),robustness.png
+"artefacts (collisions > 5 % or together < 90 % of the time, groups)",1 of 12 group configurations flagged,"DarkSpot A 20 fish: collisions 32%, together 83% (means over 10 seeds)",side_effects.png
